@@ -5,7 +5,7 @@
 **Quantitative Systems · Low-Latency C++ · ML**
 
 [![GitHub](https://img.shields.io/badge/GitHub-Dronfe-181717?style=for-the-badge&logo=github)](https://github.com/Dronfe)
-[![Focus](https://img.shields.io/badge/Focus-HFT%20%26%20Systems-0A66C2?style=for-the-badge)]()
+[![Focus](https://img.shields.io/badge/%20%26%20Systems-0A66C2?style=for-the-badge)]()
 [![OS](https://img.shields.io/badge/OS-Arch%20Linux%20%2F%20Hyprland-1793D1?style=for-the-badge&logo=arch-linux&logoColor=white)]()
 
 </div>
@@ -17,7 +17,6 @@
 I build low-latency systems, quantitative research tools, and robotics simulations from first principles. Most of my time goes into **C++20 performance engineering**, **applied probability / stochastic calculus**, and **ROS 2**.
 
 - 🔭 **Currently building:** A C++20 lock-free Limit Order Book, a Monte Carlo European option pricing engine, and the `PIPX` Python market-behavior library.
-- 🧮 **Studying:** Applied probability, stochastic calculus, linear algebra, and undergraduate competition math.
 - ⚙️ **Environment:** Arch Linux + Hyprland (dual-booted with Windows) · Git · Docker · LaTeX.
 
 ---
@@ -30,7 +29,6 @@ I build low-latency systems, quantitative research tools, and robotics simulatio
 | **Monte Carlo Option Pricing Engine** | `C++20` | European option pricing engine focused on raw execution performance. |
 | **`PIPX`** | `Python` `Pandas` | Library to measure market behavior, evaluate deviations from Gaussian distributions, and identify stock price patterns. |
 | **`chip8-emulator`** | `C++17` `SDL2` | CHIP-8 emulator built and debugged for Tathva (`TatHack-Tathva`). |
-| **Mecanum Ping Pong Catch & Throw Robot** | `ROS 2` `Gazebo` `OpenCV` | Autonomous robot simulation with custom URDF/Xacro geometry, OpenCV ball tracking, and GUI teleoperation nodes. |
 | **Lunar Subsurface Ice Detection** | `PyTorch` `CNN` | Dual-stream CNN combining Chandrayaan-2 DFSAR and OHRC data (`81.65%` accuracy, `0.81` F1 score). |
 | **Amazon Seller Address Tool** | `Python` `Streamlit` `pdfplumber` | Shipping address verification and buyer-location analytics tool for `304baskette.com`. |
 
